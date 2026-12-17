@@ -1,0 +1,5 @@
+[
+  { "code": "PIZZA10", "label": "10% off", "type": "percent", "value": 10, "minimum": 49900, "description": "Save 10% on orders over ₹499" },
+  { "code": "WELCOME50", "label": "₹50 off", "type": "fixed", "value": 5000, "minimum": 29900, "description": "Save ₹50 on orders over ₹299" },
+  { "code": "FREESHIP", "label": "Free delivery", "type": "shipping", "value": 0, "minimum": 0, "description": "Delivery fee is on us" }
+]
